@@ -1,1 +1,1 @@
-Welcome to the JavaScript30 wiki! hay man
+This wiki documents all my lessons learnt from the tutorials.
